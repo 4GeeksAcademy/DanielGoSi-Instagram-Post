@@ -1,0 +1,49 @@
+* {
+    outline: 1px solid red;
+}
+
+body {
+    background: black;
+    display: flex;
+    justify-content: center;
+}
+
+div.post {
+    width: 550px;
+    height: 700px;
+    background: white;
+    display: flex;
+    flex-direction: column;
+}
+
+div.post-header {
+    text-align: left;
+    float: left;
+    width: 50%;
+    margin-left: 20px;
+    font-size: 9px;
+}
+
+.rigoberto {
+    margin-top: 10px;
+    
+}
+
+div.icono-header {
+    font-size: 30px;
+    margin: 5px;
+    padding: 3px;
+}
+
+
+div.post-image {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 400px;
+    height:450px;
+}
+
+div.post-body {
+
+}
